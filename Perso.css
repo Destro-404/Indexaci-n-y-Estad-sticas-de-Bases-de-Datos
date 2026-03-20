@@ -1,0 +1,75 @@
+/* Paleta de Colores: Hueso (#F5F5DC), Azul Suave (#A2C2E1), Verde Suave (#A8D5BA) */
+
+body {
+    background-color: #F5F5DC; /* Color Hueso */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #A2C2E1; /* Azul Suave */
+    padding: 20px;
+    text-align: center;
+    border-bottom: 4px solid #A8D5BA; /* Verde Suave */
+}
+
+.logo-container {
+    margin-bottom: 10px;
+}
+
+.logo {
+    max-height: 80px;
+    width: auto;
+    border: 1px dashed #666; /* Recuadro para identificar el espacio del logo */
+}
+
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background-color: #ffffff;
+    margin-bottom: 20px;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border-left: 8px solid #A8D5BA; /* Detalle en Verde Suave */
+}
+
+h2 {
+    color: #5D8AA8; /* Azul más oscuro para títulos */
+    margin-top: 0;
+}
+
+.image-placeholder {
+    background-color: #f9f9f9;
+    border: 2px solid #ddd;
+    text-align: center;
+    padding: 10px;
+    margin: 15px 0;
+}
+
+.image-placeholder img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+.caption {
+    font-size: 0.85em;
+    color: #777;
+    font-style: italic;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9em;
+    color: #666;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indexación y Estadísticas de BD</title>
+    <link rel="stylesheet" href="Perso.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="logo.png" alt="Logo" class="logo">
+        </div>
+        <h1>Optimización de Bases de Datos</h1>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>¿Qué es la Indexación?</h2>
+            <p>La indexación es una estructura de datos que mejora la velocidad de las operaciones de recuperación de datos en una tabla. Funciona de manera similar al índice de un libro, permitiendo que el motor de búsqueda encuentre registros sin escanear toda la base de datos.</p>
+            <div class="image-placeholder">
+                <img src="indexacion.png" alt="Diagrama de Indexación">
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Estadísticas en Bases de Datos</h2>
+            <p>Las estadísticas son objetos que contienen información sobre la distribución de los valores en una o más columnas de una tabla. El <strong>Optimizador de Consultas</strong> utiliza estas estadísticas para estimar el número de filas y elegir el plan de ejecución más eficiente.</p>
+            <div class="image-placeholder">
+                <img src="est.png" alt="Gráfica de Estadísticas">
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Importancia del Mantenimiento</h2>
+            <ul>
+                <li><strong>Reorganización:</strong> Para reducir la fragmentación.</li>
+                <li><strong>Actualización de Estadísticas:</strong> Para evitar planes de consulta obsoletos.</li>
+                <li><strong>Monitoreo:</strong> Para identificar índices faltantes o no utilizados.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Guía Técnica de Base de Datos</p>
+    </footer>
+
+</body>
+</html>
